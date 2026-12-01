@@ -248,7 +248,7 @@ if ($hierarchyGrouping->getLabel()) {
                         <?php if ($primaryMedia): ?>
                             <div class="resource__thumbnail">
                                 <?php $altText = $primaryMedia->altText() ?: $primaryMedia->displayTitle() ?: ''; ?>
-                                <?php echo $item->linkRaw($this->thumbnail($primaryMedia, 'square', ['alt' => $altText])); ?>
+                                <?php echo $item->linkRaw($this->thumbnail($primaryMedia, 'square', ['alt' => $altText]), null, ['tabindex' => '-1', 'aria-hidden' => 'true']); ?>
                             </div>
                         <?php endif; ?>
 

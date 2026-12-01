@@ -41,7 +41,7 @@ $valueLang = $filterLocale ? [$lang, ''] : null;
                         <?php if ($primaryMedia): ?>
                             <div class="resource__thumbnail">
                                 <?php $altText = $primaryMedia->altText() ?: $primaryMedia->displayTitle() ?: ''; ?>
-                                <?php echo $resource->linkRaw($this->thumbnail($primaryMedia, 'large', ['alt' => $altText])); ?>
+                                <?php echo $resource->linkRaw($this->thumbnail($primaryMedia, 'large', ['alt' => $altText]), null, ['tabindex' => '-1', 'aria-hidden' => 'true']); ?>
                             </div>
                         <?php endif; ?>
 

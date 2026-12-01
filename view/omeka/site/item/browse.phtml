@@ -131,7 +131,7 @@ $bodyTruncate = $this->themeSetting('truncate_body_property');
             <!-- Thumbnail -->
             <?php if ($thumbnail): ?>
                 <div class="resource__thumbnail">
-                    <?php echo $item->linkRaw($thumbnail); ?>
+                    <?php echo $item->linkRaw($thumbnail, null, ['tabindex' => '-1', 'aria-hidden' => 'true']); ?>
                 </div>
             <?php endif; ?>
 

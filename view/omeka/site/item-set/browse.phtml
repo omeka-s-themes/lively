@@ -65,7 +65,7 @@ if (isset($_GET['view'])) {
             <!-- Thumbnail -->
             <?php if ($thumbnail): ?>
                 <div class="resource__thumbnail">
-                    <?php echo $itemSet->linkRaw($thumbnail); ?>
+                    <?php echo $itemSet->linkRaw($thumbnail, null, ['tabindex' => '-1', 'aria-hidden' => 'true']); ?>
                 </div>
             <?php endif; ?>
 

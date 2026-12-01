@@ -61,7 +61,7 @@ $bodyTerm = $this->siteSetting('browse_body_property_term');
                 <!-- Thumbnail -->
                 <?php if ($thumbnail && $showThumbnail) : ?>
                     <div class="resource__thumbnail">
-                        <?php echo $resource->linkRaw($thumbnail); ?>
+                        <?php echo $resource->linkRaw($thumbnail, null, $showHeading ? ['tabindex' => '-1', 'aria-hidden' => 'true'] : []); ?>
                     </div>
                 <?php endif; ?>
 

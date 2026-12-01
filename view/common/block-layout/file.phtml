@@ -34,7 +34,7 @@ if (isset($alignmentClass)) {
                             default:
                                 throw new \InvalidArgumentException(sprintf('Invalid link type "%s"', $linkType));
                         }
-                        echo $hyperlink->raw($this->thumbnail($media, $thumbnailType, ['alt' => $altText]), $url);
+                        echo $hyperlink->raw($this->thumbnail($media, $thumbnailType, ['alt' => $altText]), $url, ($link === 'item' && $showTitleOption === 'item_title') ? ['tabindex' => '-1', 'aria-hidden' => 'true'] : []);
                     } else {
                         echo $media->render([
                             'thumbnailType' => $thumbnailType,
