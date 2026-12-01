@@ -131,8 +131,8 @@
                     background-color: transparent;
                     border: none;
                     line-height: 1;
-                    margin-left: -26px;
-                    padding: 3px;
+                    margin: 0 -5.25px 0 -31.25px;
+                    padding: 4px 8.25px;
 
                     &::after {
                         @include font-awesome;
