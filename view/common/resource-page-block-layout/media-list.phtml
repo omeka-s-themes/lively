@@ -1,5 +1,4 @@
 <?php
-$escape = $this->plugin('escapeHtml');
 $resourceMedia = $resource->media();
 ?>
 <?php if ($resourceMedia): ?>
@@ -7,16 +6,8 @@ $resourceMedia = $resource->media();
     <div class="property">
         <dt><?php echo $this->translate('Media'); ?></dt>
         <?php foreach ($resourceMedia as $media): ?>
-            <?php
-            $altText = $media->altText() ?: $media->displayTitle() ?: '';
-            $thumbnail = $this->thumbnail($media, 'square', ['alt' => $altText]);
-            $linkContent = sprintf('%s<span class="resource-name">%s</span>',
-                $thumbnail,
-                $escape($media->displayTitle())
-            );
-            ?>
             <dd class="value">
-                <?php echo $media->linkRaw($linkContent, null, ['class' => 'resource-link']); ?>
+                <?php echo $media->linkPretty(); ?>
             </dd>
         <?php endforeach; ?>
     </div>
